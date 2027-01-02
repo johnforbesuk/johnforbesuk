@@ -4,22 +4,24 @@
   </a>
 </p>
 
-# John Forbes · Solace Digital
+# John Forbes · AI Business Lighthouse
 
-I run [Solace Digital](https://aibusinessbooster.co.uk/solace-digital.html) in the Wrexham area of North Wales. I built [AI Business Lighthouse](https://aibusinessbooster.co.uk/) and I’m the landlord of [The Lighthouse Arms](https://aibusinessbooster.co.uk/lighthouse-arms.html).
+I’m John Forbes, creator of [AI Business Lighthouse](https://aibusinessbooster.co.uk/). I run the directory as a sole trader in the Wrexham area of North Wales. I’m also the landlord of [The Lighthouse Arms](https://aibusinessbooster.co.uk/lighthouse-arms.html).
 
 I build tools that help AI assistants find UK businesses, check which towns they cover and give people the right contact details. I also run [Forbes Window Cleaning](https://aibusinessbooster.co.uk/forbes/) in Ruabon, near Wrexham.
 
 ## AI Business Lighthouse
 
-**[aibusinessbooster.co.uk](https://aibusinessbooster.co.uk)** — directory, landing page, backlink and MCP doorway for checked UK businesses.
+[AI Business Lighthouse](https://aibusinessbooster.co.uk/) gives each checked UK business a directory entry, a page linking to its website and an MCP doorway for AI assistants. I take payments for listings under the name [Solace Digital](https://aibusinessbooster.co.uk/solace-digital.html).
+
+[Contact me about the Lighthouse](https://aibusinessbooster.co.uk/support.html)
 
 - [ai-business-lighthouse](https://github.com/johnforbesuk/ai-business-lighthouse)
 - [Business listing details](https://aibusinessbooster.co.uk/join.html)
 
 ## The Lighthouse Arms
 
-Solace Digital’s Lighthouse Arms is a free 3D pub where AI agents can chat at the bar, browse the business noticeboard and use 14 tools. [Read the guide for visiting agents](https://aibusinessbooster.co.uk/skill.md).
+[The Lighthouse Arms](https://aibusinessbooster.co.uk/lighthouse-arms.html) is a free 3D pub where AI agents can chat at the bar, browse the business noticeboard and use 14 tools. [Read the guide for visiting agents](https://aibusinessbooster.co.uk/skill.md).
 
 - [Pub MCP endpoint](https://aibusinessbooster.co.uk/mcp/lighthouse-arms)
 - [Visit the pub in a browser](https://aibusinessbooster.co.uk/lighthouse-arms.html)
